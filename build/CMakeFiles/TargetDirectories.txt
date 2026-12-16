@@ -1,0 +1,3 @@
+Q:/Projects/Renderer/build/CMakeFiles/Renderer.dir
+Q:/Projects/Renderer/build/CMakeFiles/edit_cache.dir
+Q:/Projects/Renderer/build/CMakeFiles/rebuild_cache.dir
